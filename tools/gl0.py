@@ -1,0 +1,1 @@
+MD={'대전':'a w120','캠프':'down a w100','석세스':'down down a w200','신인':'down down down a w100','사운드':'down down down down a w100','페넌트':'right a w120','리그':'right down a w120','시나리오':'right down down a w120','어레인지':'right down down down a w100','옵션':'right down down down down a w100'}
